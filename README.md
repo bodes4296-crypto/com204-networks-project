@@ -2,6 +2,10 @@
 
 Coursework for COM204 (Computer Networks): a four-site enterprise network built in Cisco Packet Tracer.
 
+![Full topology of the four-site network](screenshots/topology-full.png)
+
+*The full topology: HQ and three branch sites, each with a router, a Layer 3 core switch and three access switches for HR, IT and Sales.*
+
 ## Topology
 
 - One headquarters and three branch offices, four sites in total.
@@ -25,9 +29,24 @@ Coursework for COM204 (Computer Networks): a four-site enterprise network built 
 - Three IPsec site-to-site tunnels between HQ and the branches, using ESP with AES and SHA-HMAC.
 - Cisco CallManager Express on each router, serving 12 IP phones over the voice VLAN.
 
+## Screenshots
+
+![HQ and BR1 in detail](screenshots/topology-hq-br1.png)
+
+*HQ and BR1 enlarged, showing the parallel uplinks from each access switch to its core.*
+
+![show ip interface brief on an HQ access switch](screenshots/show-ip-interface-brief.png)
+
+*`show ip interface brief` on an HQ access switch, with the VLAN 202 management address up.*
+
+![Port security and spanning-tree detail](screenshots/port-security-spanning-tree.png)
+
+*Port security and spanning-tree detail on an HQ access switch port.*
+
 ## Files
 
 - `project.pkt` - the Cisco Packet Tracer topology.
+- `Abdelrahman_Sayed_Network_Report.pdf` - the written report for the project.
 
 ## How to open
 
