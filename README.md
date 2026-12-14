@@ -35,6 +35,10 @@ Coursework for COM204 (Computer Networks): a four-site enterprise network built 
 
 *HQ and BR1 enlarged, showing the parallel uplinks from each access switch to its core.*
 
+![BR2 and BR3 in detail](screenshots/topology-br2-br3.png)
+
+*The other two branch sites enlarged, with their parallel uplinks.*
+
 ![show ip interface brief on an HQ access switch](screenshots/show-ip-interface-brief.png)
 
 *`show ip interface brief` on an HQ access switch, with the VLAN 202 management address up.*
